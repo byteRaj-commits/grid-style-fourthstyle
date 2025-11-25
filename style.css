@@ -12,4 +12,27 @@
   padding: 2rem;
   gap: 1rem;
   grid-template-areas: "content1 content1 content2 content2" "content3 content4 content4 content4" "content5 content5 content5 content5";
+}
+.container .item {
+  background-color: rgba(171, 220, 220, 0.6);
+  color: rgb(17, 14, 14);
+  border: 0.2rem solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container #content1 {
+  grid-area: content1;
+}
+.container #content2 {
+  grid-area: content2;
+}
+.container #content3 {
+  grid-area: content3;
+}
+.container #content4 {
+  grid-area: content4;
+}
+.container #content5 {
+  grid-area: content5;
 }/*# sourceMappingURL=style.css.map */
