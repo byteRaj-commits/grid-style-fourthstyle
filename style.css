@@ -23,16 +23,21 @@
 }
 .container #content1 {
   grid-area: content1;
+  background-color: rgb(236, 127, 255);
 }
 .container #content2 {
   grid-area: content2;
+  background-color: rgb(127, 255, 253);
 }
 .container #content3 {
   grid-area: content3;
+  background-color: rgba(255, 178, 127, 0.801);
 }
 .container #content4 {
   grid-area: content4;
+  background-color: rgb(255, 255, 127);
 }
 .container #content5 {
   grid-area: content5;
+  background-color: rgb(135, 236, 203);
 }/*# sourceMappingURL=style.css.map */
